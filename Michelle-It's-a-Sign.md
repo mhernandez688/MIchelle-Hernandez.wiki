@@ -11,14 +11,12 @@ I often think of the movie “Big.” Tom Hank’s character (still a boy) goes 
 This version of the fortune teller is very preliminary.  It feels like it’s the first draft in what will be a much longer term project.  I find that the effect of the thermal printer and the random selection of the fortunes to be most exciting.  I am having problems making a solid connection to the capacitive sensor. I initially wanted the shape of a hand cutout in copper to be the physical switch to the sensor, then i decided i wanted to use a "lucky" because it made more sense to the concept to have a symbolic idol.  I couldn’t get either one to work well. Given more time I feel like I may explore using other types of sensors to interact with the printer; maybe open up the dispensing mechanism to movement or light in other iterations. I wanted this version to be portable, so the shoe box casing worked well to work out the design without feeling monetarily strapped if anything went wrong.  Since the design is also a prototype, the materials chosen don’t have much of a personality but are being used while i get a better grip on the device’s functions.  I still, in this case, need to make a stable physical connection from the capacitive sensor to the printer.
 
 
-MIchelle-Hernandez/20171212_205945 (1).jpg
 This is a mess of fortunes on my table
 
-MIchelle-Hernandez/20171212_205948.jpg
+
 this is the box when i was trying to get the penny to work
 
-![](MIchelle-Hernandez/20171212_202823_1.mp4)
+
 
 this was the one time i got it working
-
-
+![](https://github.com/mhernandez688/MIchelle-Hernandez/blob/master/20171212_202823_1.mp4)
